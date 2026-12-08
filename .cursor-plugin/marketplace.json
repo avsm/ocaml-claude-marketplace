@@ -1,0 +1,28 @@
+{
+  "name": "ocaml-claude-marketplace",
+  "owner": {
+    "name": "Anil Madhavapeddy",
+    "email": "anil@recoil.org"
+  },
+  "metadata": {
+    "description": "OCaml development plugins, including project setup, build migration, RFC integration, opam publishing, and code style",
+    "version": "1.2.0"
+  },
+  "plugins": [
+    {
+      "name": "ocaml-dev",
+      "source": "plugins/ocaml-dev",
+      "description": "Comprehensive OCaml development toolkit with project setup, build migration, testing, RFC integration, opam publishing, and code style assistance",
+      "version": "1.6.0",
+      "author": {
+        "name": "Anil Madhavapeddy",
+        "email": "anil@recoil.org"
+      },
+      "homepage": "https://github.com/avsm/ocaml-claude-marketplace",
+      "repository": "https://github.com/avsm/ocaml-claude-marketplace",
+      "license": "ISC",
+      "keywords": ["ocaml", "dune", "opam"],
+      "category": "developer-tools"
+    }
+  ]
+}

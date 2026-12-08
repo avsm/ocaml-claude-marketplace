@@ -1,0 +1,20 @@
+{
+  "name": "ocaml-claude-marketplace",
+  "interface": {
+    "displayName": "OCaml development"
+  },
+  "plugins": [
+    {
+      "name": "ocaml-dev",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ocaml-dev"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

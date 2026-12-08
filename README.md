@@ -1,7 +1,8 @@
 # OCaml Claude Marketplace
 
-A collection of Claude Code plugins for OCaml development, based initially on
-the experiences in <https://anil.recoil.org/notes/2025-aoah>
+Plugins for OCaml development in Claude Code, Grok Build, Cursor, and
+Codex, based initially on the experiences in
+<https://anil.recoil.org/notes/2025-aoah>
 
 ## Installation
 
@@ -16,6 +17,28 @@ Then install the OCaml development plugin:
 ```
 /plugin install ocaml-dev@ocaml-claude-marketplace
 ```
+
+### Grok Build and Cursor
+
+The Grok Build terminal already accepts the Claude marketplace files.
+
+```
+grok plugin marketplace add avsm/ocaml-claude-marketplace
+grok plugin install ocaml-dev --trust
+```
+
+Grok Build and Cursor load this repository as a marketplace from
+`.cursor-plugin/marketplace.json`. Install `ocaml-dev` from that
+marketplace.
+
+### Codex
+
+```
+codex plugin marketplace add avsm/ocaml-claude-marketplace
+codex plugin add ocaml-dev@ocaml-claude-marketplace
+```
+
+Skills and commands are the files under `plugins/ocaml-dev`. `.lsp.json` remains the Claude Code and Grok LSP configuration. The Cursor and Codex manifests do not list LSP.
 
 ## Available Plugins
 
