@@ -9,11 +9,13 @@ Grok Build. Installation is in the [repository README](../../README.md).
 
 | Command | Description |
 |---------|-------------|
-| `/init-ocaml [name]` | Initialize a new OCaml project with dune, opam, CI, and standard files |
+| `/init-ocaml [project-name]` | Initialize a new OCaml project with dune, opam, CI, and standard files |
 | `/port-to-dune` | Migrate from ocamlbuild/topkg to dune build system |
-| `/add-rfc <number>` | Fetch IETF RFC and add OCamldoc citations |
+| `/add-rfc <rfc-number>` | Fetch IETF RFC and add OCamldoc citations |
 | `/ocaml-npm` | Set up npm publishing workflow for js_of_ocaml/wasm_of_ocaml |
-| `/tidy [path]` | Refactor OCaml code to be more idiomatic and maintainable |
+| `/tidy [file-or-directory]` | Refactor OCaml code to be more idiomatic and maintainable |
+
+Each skill below is also a slash command, under the skill's name.
 
 ### Skills (Auto-invoked)
 
@@ -21,19 +23,22 @@ Grok Build. Installation is in the [repository README](../../README.md).
 
 | Skill | Description |
 |-------|-------------|
-| ocaml-project-setup | Project structure, dune-project, .mli files, CI configuration |
-| ocaml-dune-migration | Migrating from ocamlbuild/topkg to dune (_tags, .mllib, pkg.ml) |
-| ocaml-npm-publishing | Publishing to npm via js_of_ocaml and wasm_of_ocaml |
+| project-setup | Project structure, dune-project, .mli files, CI configuration |
+| dune-migration | Migrating from ocamlbuild/topkg to dune (_tags, .mllib, pkg.ml) |
+| npm-publishing | Publishing to npm via js_of_ocaml and wasm_of_ocaml |
 
 #### Code Quality
 
 | Skill | Description |
 |-------|-------------|
-| ocaml-code-style | Refactoring patterns, naming conventions, module hygiene |
+| ocaml | Interfaces, `result`, dune, and the libraries this plugin assumes |
+| code-style | Refactoring patterns, naming conventions, module hygiene |
 | doc-style | Comment and ocamldoc style in the voice of a POSIX manpage |
 | review-ocaml | Two-phase project review: interfaces first, then per-module subagents |
-| ocaml-testing | Testing with Alcotest, Eio mocks, cram tests |
+| result | `Result` values and `let*` bindings |
+| testing | Testing with Alcotest, Eio mocks, cram tests |
 | fuzz | Fuzz testing with Crowbar for parsers and encoders |
+| security | Checks for parsers, integers, buffers, and cryptographic use |
 
 #### Documentation
 
@@ -41,8 +46,8 @@ Grok Build. Installation is in the [repository README](../../README.md).
 |-------|-------------|
 | ocaml-docs | Fixing odoc warnings, reference syntax, cross-package refs |
 | doc-style | What the prose should say: manpage voice, `[f x y] is ...`, no filler |
-| ocaml-tutorials | Creating .mld tutorials with MDX executable examples |
-| ocaml-rfc-integration | Working with IETF RFCs, OCamldoc citations |
+| tutorials | Creating .mld tutorials with MDX executable examples |
+| rfc-integration | Working with IETF RFCs, OCamldoc citations |
 
 #### Libraries & Frameworks
 
@@ -51,6 +56,7 @@ Grok Build. Installation is in the [repository README](../../README.md).
 | eio | Eio concurrency: fibers, switches, mocks, cohttp-eio, bytesrw |
 | cmdliner | CLI design with cmdliner following Bünzli's principles |
 | jsont | Type-safe JSON encoding/decoding with jsont |
+| logs | Per-module log sources and levels with the Logs library |
 | effects | OCaml 5 algebraic effects design patterns |
 
 #### Performance & Advanced
@@ -58,6 +64,7 @@ Grok Build. Installation is in the [repository README](../../README.md).
 | Skill | Description |
 |-------|-------------|
 | memtrace | Allocation profiling to identify hotspots |
+| progress | Terminal progress bars and spinners |
 | oxcaml | OxCaml extensions: modes, stack allocation, unboxed types, SIMD, zero-alloc |
 
 ### LSP Integration
